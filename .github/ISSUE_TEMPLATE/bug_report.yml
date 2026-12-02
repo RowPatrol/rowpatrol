@@ -1,0 +1,52 @@
+name: Bug report
+description: Something in Row Patrol doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Report a bug...** in the app's command palette fills this in for you.
+        Don't paste passwords, connection strings or private data. Security problems go to support@rowpatrol.app instead.
+  - type: input
+    id: version
+    attributes:
+      label: Row Patrol version
+      description: Shown in License & Updates.
+      placeholder: Row Patrol 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: macOS 15 (arm64), Windows 11, Ubuntu 24.04 (Wayland)...
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Database engine
+      placeholder: PostgreSQL 16, MySQL 8.4, SQLite, SQL Server 2022, Turso... (or "none")
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Connect to ...
+        2. Run ...
+        3. See ...
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: Environment, the recent error log or the last crash report, as copied from the app. Read it before posting.

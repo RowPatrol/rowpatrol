@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest something Row Patrol should do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like Row Patrol to do?
+      description: The problem you're trying to solve helps more than a specific design.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Row Patrol version (optional)
+  - type: input
+    id: os
+    attributes:
+      label: Operating system (optional)
+  - type: input
+    id: engine
+    attributes:
+      label: Database engine (optional)
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
